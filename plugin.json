@@ -1,0 +1,56 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "yemen-legal-ai",
+  "version": "1.1.1",
+  "description": "Arabic legal research, drafting, litigation and case workflows for Yemeni lawyers, with source verification and confidentiality safeguards.",
+  "author": {
+    "name": "amged SABEEH",
+    "url": "https://h21.news/"
+  },
+  "keywords": [
+    "Yemen",
+    "legal",
+    "Arabic",
+    "law",
+    "litigation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "المحامي اليمني الذكي",
+        "shortDescription": "مساعد قانوني يمني للمحامين",
+        "longDescription": "مساعد عربي للمحامين والباحثين القانونيين في اليمن، يضم 17 مهارة للبحث في التشريعات، وتحليل القضايا والأحكام والأدلة، وإعداد مسودات المذكرات والطعون، ومراجعة العقود والحسابات القانونية. يعتمد على الأدوات والمصادر المتاحة في ChatGPT، ويشترط التحقق من النصوص ونفاذها. لا يحل محل المحامي المرخص، ولا يتضمن قاعدة قضايا دائمة أو خادماً خارجياً. فكرة وإعداد وتطوير: amged SABEEH — حضرموت21: https://h21.news/",
+        "developerName": "amged SABEEH",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "اعرض لوحة القيادة الرئيسية للمحامي اليمني الذكي",
+          "ابحث في التشريعات اليمنية وتحقق من النصوص والنفاذ",
+          "حلل قضية افتراضية وأعد مذكرة قانونية موثقة"
+        ],
+        "logo": "assets/legal-icon.png",
+        "composerIcon": "assets/legal-icon.png",
+        "brandColor": "#14283E",
+        "brandColorDark": "#D4AF37"
+      },
+      "review": {
+        "prompts": [
+          "اعرض لوحة القيادة والتعريف بمطور البوت.",
+          "ابحث عن النصوص اليمنية المنظمة للإثبات، وبيّن حالة التحقق من المصادر.",
+          "حلل عقد إيجار افتراضي واكتب جدول المخاطر دون اختلاق مواد قانونية.",
+          "أعد مسودة مذكرة دفاع لقضية افتراضية وميز بين الوقائع والادعاءات.",
+          "ما حدود سرية الملفات والقدرة على حفظ القضايا في هذه الإضافة؟"
+        ]
+      },
+      "publication": {
+        "release_notes": "Version 1.1.0: creator attribution, Hadramout21 link, Arabic listing, icon, and onboarding guidance. Retains 17 legal workflow skills. No external servers or accounts connected.",
+        "countries": [
+          "YE"
+        ]
+      }
+    }
+  },
+  "homepage": "https://h21.news/"
+}
